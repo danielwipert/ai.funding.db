@@ -1,0 +1,47 @@
+{
+ "run_id": "2026-12-01",
+ "filings_pulled": 916,
+ "parse_errors": 0,
+ "passed_filter": 35,
+ "filter_drops": {
+  "industry group": 815,
+  "amount sold": 65,
+  "amendment": 1
+ },
+ "with_homepage": 22,
+ "final": {
+  "drop": 32,
+  "review": 2,
+  "ship": 1
+ },
+ "shipped": [
+  "Hardshell Inc"
+ ],
+ "review": [
+  "RockED Co Inc.",
+  "Exponential Platform Inc."
+ ],
+ "no_homepage_found": [
+  "DocToMe, Inc.",
+  "Dune Research, Inc.",
+  "Robotic Research OpCo, LLC",
+  "Esque Collective, Inc.",
+  "OneBalance",
+  "Project Charlie Holdco, LLC",
+  "Counterfact Labs, Inc.",
+  "ARKS Bespoke Holdings LLC",
+  "Crosscut SPV Frontier LP - Series 3",
+  "Eighty Twenty One Inc.",
+  "Intelligent Legal Solutions (ILS), Inc.",
+  "MetAI Technology Inc",
+  "TLC Viridian Co-Invest LLC"
+ ],
+ "dashboard_changes": {
+  "sent to review": 2,
+  "companies added": 1
+ },
+ "tavily_searches": 49,
+ "tavily_cost_usd_if_paid": 0.392,
+ "model_cost_usd": 0.0311,
+ "runtime_minutes": 7.7
+}

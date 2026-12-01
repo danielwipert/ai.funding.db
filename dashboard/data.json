@@ -1,6 +1,59 @@
 {
  "companies": [
   {
+   "cik": "0002087718",
+   "company_name": "Hardshell Inc",
+   "homepage_url": "https://hardshell.ai",
+   "filing_date": "2026-11-30",
+   "amount_sold_usd": 4249998,
+   "state": "VA",
+   "description": "Hardshell secures the data layer of enterprise AI \u2014 data hardening, secure RAG telemetry, exposure testing, and guardrails between enterprise data and LLM platforms. The core product exists only because of AI/LLM adoption (model memorization, retrieval-path leakage, MITRE ATLAS mapping), fitting the 'AI infrastructure/guardrails' inclusion category. Founders' defense backgrounds are biographical, not a public-sector/defense product focus; the homepage sells to enterprise AI platforms broadly.",
+   "related_persons": [
+    {
+     "name": "Andrew Schoka",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Hunter Moore",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Uday Gupta",
+     "relationships": [
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2087718/000208771826000003/",
+   "accession_no": "0002087718-26-000003",
+   "first_seen": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "review_reason": null,
+   "homepage_match": "strong",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.9,
+     "reason": "Core product is AI security infrastructure (guardrails, telemetry, dataset hardening for LLM/RAG pipelines) \u2014 the product would not exist without ML/LLMs. No exclusion criteria met."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.9,
+     "reason": "The rubric explicitly includes 'sells model access or infrastructure (inference, evals, observability, data labeling, guardrails).' Hardshell's product provides guardrails, telemetry, and observability specifically for enterprise AI systems, as detailed on its homepage. The product would not exist without AI because it is designed to protect data flows in AI workflows. Therefore, it qualifies as an AI company under the infrastructure category."
+    }
+   ],
+   "contacted": false,
+   "note": ""
+  },
+  {
    "cik": "0001886670",
    "company_name": "Ennabl, Inc.",
    "homepage_url": "https://ennabl.ai",
@@ -1812,6 +1865,116 @@
  ],
  "review": [
   {
+   "cik": "0001876674",
+   "company_name": "RockED Co Inc.",
+   "homepage_url": "https://rocked.us",
+   "filing_date": "2026-11-25",
+   "amount_sold_usd": 5000006,
+   "state": "FL",
+   "description": "RockED is a training/people-development platform for automotive dealership employees. It offers bite-sized learning content, gamification, and performance analytics. The AI elements ('Virtual Coach' roleplay with AI-powered customers, 'AI Coach' nav item, adaptive learning) are features layered onto a training content platform \u2014 the core product is expert-crafted automotive training content and certifications that would exist without AI.",
+   "related_persons": [
+    {
+     "name": "Matthias Stoever",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Marco Schnabl",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Jaroslaw Gabor",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Percy Pearl",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Dennis Glazer",
+     "relationships": [
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/1876674/000187667426000003/",
+   "accession_no": "0001876674-26-000003",
+   "first_seen": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "review_reason": "models disagree",
+   "homepage_match": "strong",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "no",
+     "confidence": 0.85,
+     "reason": "This is a training/LMS platform for the automotive industry where AI is a feature (AI roleplay coach, adaptive learning), not the core product. The homepage leads with learning content, guides, and certifications from automotive experts; the model enhances the experience but the product clearly exists and works without it. No model building, model access, or model-as-core-product evidence."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.85,
+     "reason": "Despite the case against, the rubric includes 'Sells a tool where named AI agents perform a core job and the homepage says what work they do, even if the underlying tool would work without them.' RockED's Virtual Coach is exactly that: a named AI agent (AI-powered customers) that performs the core job of immersive roleplay training, and the homepage describes its functionality in detail. This inclusion criterion is met, so RockED qualifies as an AI company under the rubric."
+    }
+   ]
+  },
+  {
+   "cik": "0002167019",
+   "company_name": "Exponential Platform Inc.",
+   "homepage_url": "https://exponentialcare.ai",
+   "filing_date": "2026-11-25",
+   "amount_sold_usd": 5370000,
+   "state": "NJ",
+   "description": "Exponential Platform Inc. (Triage by Exponential) is an AI-powered referral triage platform for post-acute care facilities that aggregates referrals, auto-prioritizes them against admissions criteria, and generates clinical and behavioral summaries to speed patient intake.",
+   "related_persons": [
+    {
+     "name": "Daniel Schoenbrun",
+     "relationships": [
+      "Executive Officer",
+      "Director",
+      "Promoter"
+     ]
+    },
+    {
+     "name": "Adam Moisa",
+     "relationships": [
+      "Executive Officer",
+      "Director",
+      "Promoter"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2167019/000216701926000001/",
+   "accession_no": "0002167019-26-000001",
+   "first_seen": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "review_reason": "a model was under the confidence floor",
+   "homepage_match": "weak",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.85,
+     "reason": "The Form D company (Exponential Platform Inc., Bergenfield, NJ) matches the website's privacy policy (Exponential LLC, Bergenfield, NJ, support@exponentialplatform.com). The product, 'Triage by Exponential,' is an AI referral-triage platform for post-acute care: the homepage leads with 'Empower your team with cutting-edge AI' and describes core model functions \u2014 auto-prioritizing referrals based on admissions criteria and generating clinical and behavioral summaries. The core decisioning/summarization work is performed by the model, satisfying the 'core function performed by a model' inclusion criterion. No exclusion criteria apply (not a services firm, not hardware/biotech, no crypto, no defense focus). Minor caveat: the entity names vary slightly (Inc./LLC/Platform), but location and product domain (exponentialcare.ai / exponetialtriage.com) strongly indicate the same company."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "no",
+     "confidence": 0.7,
+     "reason": "The evidence suggests the AI is a feature enhancing a referral management platform, not the core product. The rubric requires the model to be the product or its core; here, the product is a triage system that could exist without AI. The homepage lacks specificity about the model's role, and the inclusion criteria for named agents or AI as lead noun are not met."
+    }
+   ]
+  },
+  {
    "cik": "0002163334",
    "company_name": "MAPLE PRIVACY LABS, INC.",
    "homepage_url": "https://privacypick.com",
@@ -3250,5 +3413,5 @@
    ]
   }
  ],
- "updated_at": "2026-11-24T00:12:24+00:00"
+ "updated_at": "2026-12-01T02:02:02+00:00"
 }
