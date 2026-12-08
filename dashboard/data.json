@@ -1,6 +1,653 @@
 {
  "companies": [
   {
+   "cik": "0002016049",
+   "company_name": "RapidFire AI, Inc.",
+   "homepage_url": "https://rapidfire.ai",
+   "filing_date": "2026-12-07",
+   "amount_sold_usd": 2821100,
+   "state": "CA",
+   "description": "RapidFire AI provides a full-stack agent optimization platform that lets AI teams launch and evaluate hundreds of agentic application configurations simultaneously \u2014 spanning data preprocessing, retrieval, prompts, models, and agentic structures \u2014 automatically stopping weak runs and cloning winners to reach better eval metrics faster and at lower compute cost.",
+   "related_persons": [
+    {
+     "name": "Gary Hagmueller",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Arun Kumar",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Graham Brooks",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "John Schroeder",
+     "relationships": [
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2016049/000201604926000002/",
+   "accession_no": "0002016049-26-000002",
+   "first_seen": "2026-12-08",
+   "last_updated": "2026-12-08",
+   "review_reason": null,
+   "homepage_match": "strong",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.95,
+     "reason": "RapidFire AI sells an AI experimentation/optimization platform \u2014 testing and evaluating hundreds of agent versions across models, prompts, retrieval, and agentic structures. This is AI infrastructure (evals/optimization) whose core product would not exist without ML/LLMs. The Form D company name, Mountain View location, and Gary Hagmueller match the website."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.9,
+     "reason": "The rubric explicitly includes companies that sell infrastructure for evals and observability. RapidFire's platform is precisely that: an evaluation and optimization platform for AI agents. The product is purpose-built for AI development and would not exist in its current form without the prevalence of LLMs and AI agents. The homepage clearly describes the product's role in testing AI agents, which aligns with the inclusion criteria. Thus, the case against is not strong enough to override the explicit inclusion. The company qualifies as an AI company."
+    }
+   ],
+   "contacted": false,
+   "note": ""
+  },
+  {
+   "cik": "0002033975",
+   "company_name": "Superhuman Platform Inc.",
+   "homepage_url": "https://superhuman.com",
+   "filing_date": "2026-12-07",
+   "amount_sold_usd": 19677836,
+   "state": "CA",
+   "description": "Superhuman is the email productivity app, now expanded into a platform (Mail, Docs, Calendar) whose core functions are performed by AI agents: the Go assistant that works across apps and tabs, Email Assistant that auto-drafts replies in your voice, Auto Labels and Auto Archive for inbox triage, custom agents for meeting prep and recaps, Humanizer and AI Detector for writing, and a library of 100+ agents. The homepage leads with the agents and explains in detail what each model-driven agent does.",
+   "related_persons": [
+    {
+     "name": "Oleksiy Shevchenko",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Maksym Lytvyn",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Hemant Taneja",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Matt Hudson",
+     "relationships": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Reid Hoffman",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Shishir Mehrotra",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2033975/000203397526000006/",
+   "accession_no": "0002033975-26-000006",
+   "first_seen": "2026-12-08",
+   "last_updated": "2026-12-08",
+   "review_reason": null,
+   "homepage_match": "weak",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.95,
+     "reason": "Named AI agents (Go, Email Assistant, custom agents, Grammarly, AI Detector) perform core jobs \u2014 auto-drafting email, labeling and archiving the inbox, scheduling, summarizing \u2014 and the homepage extensively describes what the models do. This is not an 'AI-powered insights' feature bolted onto a working product; the agent layer is the lead product. No exclusions apply: no services/consulting, no hardware, no crypto, and no public sector/defense lead."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.9,
+     "reason": "The case against is weak because Superhuman sells a product (Go) whose core function is performed by a model\u2014a copilot that drafts, schedules, and summarizes. The homepage describes what the model does, not just that it exists, and features named agents performing core jobs. Multiple inclusion criteria are met, and no exclusions apply. The company is clearly an AI company under the rubric."
+    }
+   ],
+   "contacted": false,
+   "note": ""
+  },
+  {
+   "cik": "0002098632",
+   "company_name": "SonarSource, Inc",
+   "homepage_url": "https://sonarsource.com",
+   "filing_date": "2026-12-07",
+   "amount_sold_usd": 43846461,
+   "state": "TX",
+   "description": "SonarSource (Sonar) sells code verification and governance for the agentic software era: SonarQube (static analysis quality/security gates), SonarQube Advanced Security (SCA), Gitar (AI code review of PRs), Sonar Vortex (context and real-time verification for AI coding agents), and AI agents like the Remediation Agent and Hunter Agent that fix tech debt and hunt security flaws autonomously.",
+   "related_persons": [
+    {
+     "name": "Tariq Shaukat",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Eyal Ben David",
+     "relationships": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Jean Campeau",
+     "relationships": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Olivier Gaudin",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Matthew Gatto",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Richard Wells",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Paul Strelzick",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Kevin Thompson",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Alexander Ferro",
+     "relationships": [
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2098632/000209863226000001/",
+   "accession_no": "0002098632-26-000001",
+   "first_seen": "2026-12-08",
+   "last_updated": "2026-12-08",
+   "review_reason": null,
+   "homepage_match": "strong",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.85,
+     "reason": "SonarSource's homepage leads with AI code review and agentic verification, and it sells multiple named AI agents performing core jobs with explicit descriptions of the work they do: the SonarQube Remediation Agent (autonomously clears tech debt by opening verified PRs), the SonarQube Hunter Agent (AI security agent hunting logic flaws), Gitar (AI code review that inspects every PR and applies fixes), and Sonar Vortex (guides and verifies coding agents). This satisfies the include criterion for named AI agents performing a core job, and the company is not excluded by any disqualifier (no crypto, no defense-led positioning, not a services firm). The caveat lowering confidence: Sonar's foundational product (static analysis code quality/security) predates AI and would work without it, so this is a legacy tool company that has pivoted its positioning heavily toward AI \u2014 but under the rubric as written, the named agents doing core work qualify it."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.9,
+     "reason": "Despite the strong case against, the company now sells multiple AI-native products (Gitar, Sonar Vortex, Remediation Agent, Hunter Agent) whose core functions are performed by models. The homepage describes what these agents do, meeting the inclusion criteria. No exclusion applies. The company is pivoting to AI, and its primary offering now includes AI-dependent products, making it an AI company under the rubric."
+    }
+   ],
+   "contacted": false,
+   "note": ""
+  },
+  {
+   "cik": "0002055974",
+   "company_name": "Consio AI, Inc.",
+   "homepage_url": "https://consio.ai",
+   "filing_date": "2026-12-03",
+   "amount_sold_usd": 1000000,
+   "state": "DE",
+   "description": "Consio AI provides autonomous AI voice and text agents for ecommerce brands that handle customer conversations across phone, SMS and iMessage, recover abandoned checkouts, resolve support issues, and attribute revenue.",
+   "related_persons": [
+    {
+     "name": "Philippe Roireau",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Martin Latrille",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2055974/000205597426000003/",
+   "accession_no": "0002055974-26-000003",
+   "first_seen": "2026-12-08",
+   "last_updated": "2026-12-08",
+   "review_reason": null,
+   "homepage_match": "weak",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.95,
+     "reason": "Homepage is consio.ai, matching the Form D company name 'Consio AI, Inc.' and the Dover, DE address. The product is autonomous AI voice and text agents for ecommerce brands \u2014 named AI agents perform core jobs (answering calls, recovering abandoned checkouts, processing returns), so it clearly meets the inclusion criteria."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.95,
+     "reason": "Homepage describes AI agents performing core functions (calls, SMS, recovery) as the product, not a bolted-on feature."
+    }
+   ],
+   "contacted": false,
+   "note": ""
+  },
+  {
+   "cik": "0002095903",
+   "company_name": "AiStrike, Inc.",
+   "homepage_url": "https://aistrike.com",
+   "filing_date": "2026-12-03",
+   "amount_sold_usd": 3200000,
+   "state": "CA",
+   "description": "AI-native SOC automation platform for security operations",
+   "related_persons": [
+    {
+     "name": "Nitin Agale",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Nishtha Agale",
+     "relationships": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Pramod Gosavi",
+     "relationships": [
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2095903/000209590326000001/",
+   "accession_no": "0002095903-26-000001",
+   "first_seen": "2026-12-08",
+   "last_updated": "2026-12-08",
+   "review_reason": null,
+   "homepage_match": "strong",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.95,
+     "reason": "AiStrike is an AI-native security operations platform whose core functions \u2014 triage, investigation, detection engineering, and response \u2014 are performed by AI models (composite AI combining ML, knowledge graphs, and LLMs). The homepage describes what the models do in detail, and the product would not exist without them. It is not a services firm, hardware, crypto, or defense-focused."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.95,
+     "reason": "The evidence shows that AiStrike's platform is built on composite AI (ML, knowledge graphs, LLMs) and its core functions\u2014detection, investigation, response\u2014are performed by AI models. The company describes itself as 'AI-native' and the homepage explains what the model does. It has named AI agents (e.g., for Detection Optimization). The MDR service is an extension of the platform, not the primary business. The company is not a services firm, hardware, crypto, or public sector focused. Therefore, the case against is weak; the inclusion criteria are clearly met."
+    }
+   ],
+   "contacted": false,
+   "note": ""
+  },
+  {
+   "cik": "0001997846",
+   "company_name": "ROCKET DOCTOR AI INC.",
+   "homepage_url": "https://rocketdoctor.ai",
+   "filing_date": "2026-12-02",
+   "amount_sold_usd": 1500000,
+   "state": "A1",
+   "description": "Rocket Doctor AI is a Vancouver-based AI healthcare company whose core product is the Global Library of Medicine, a physician-built clinical AI engine powering a digital health platform, medical education suite, AI voice nurse, and automated patient triage.",
+   "related_persons": [
+    {
+     "name": "Essam Hamza",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Richard Atkins",
+     "relationships": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Kevin Peterson",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Christopher Cherry",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Sean Clifford",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Andrew Zimmerman",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Kelly Pladson",
+     "relationships": [
+      "Executive Officer"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/1997846/000206075526000073/",
+   "accession_no": "0002060755-26-000073",
+   "first_seen": "2026-12-08",
+   "last_updated": "2026-12-08",
+   "review_reason": null,
+   "homepage_match": "strong",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.9,
+     "reason": "The homepage leads with AI as the core of the product: a proprietary 'Global Library of Medicine' described as their 'AI brain' with proprietary algorithms, plus AI-powered triage (RD AI Connect), AI voice nurse, and AI-driven clinical training. The model performs the core function of the products, not a bolted-on feature. The Form D company (Rocket Doctor AI Inc., Vancouver, CEO Essam Hamza) matches the website (Rocket Doctor AI, Vancouver, Dr. Essam Hamza). Healthcare delivery is the vertical, but the products are model-driven, which fits the include criteria."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.85,
+     "reason": "Homepage leads with 'AI Healthcare Company' and describes AI as core to product (GLM, AI-Voice Nurse, etc.)."
+    }
+   ],
+   "contacted": false,
+   "note": ""
+  },
+  {
+   "cik": "0002092692",
+   "company_name": "Upstage AI, Inc.",
+   "homepage_url": "https://upstage.ai",
+   "filing_date": "2026-12-02",
+   "amount_sold_usd": 2500000,
+   "state": "CA",
+   "description": "Upstage AI builds LLMs (Solar family) and document processing engines (Document Parse, Information Extract) sold via API, cloud marketplaces, and on-prem deployment.",
+   "related_persons": [
+    {
+     "name": "Kyungsil Roh",
+     "relationships": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Eunjeong Park",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Sunghun Kim",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Hwalsuk Lee",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Hanna Ryu",
+     "relationships": [
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2092692/000209269226000001/",
+   "accession_no": "0002092692-26-000001",
+   "first_seen": "2026-12-08",
+   "last_updated": "2026-12-08",
+   "review_reason": null,
+   "homepage_match": "weak",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.98,
+     "reason": "Upstage builds and sells LLMs (Solar Pro 4, Solar Mini 4, Syn Pro) and document intelligence models (Document Parse, Information Extract) \u2014 the model is the product. Matches the Form D company name and director Sunghun Kim."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.95,
+     "reason": "Upstage AI's primary products are its own LLMs (Solar Pro, Solar Mini, Syn Pro) and document AI tools (Document Parse, Information Extract) that would not exist without machine learning. The homepage describes what the models do and sells model access, fitting the inclusion criteria. It is not a services firm, hardware, or excluded vertical."
+    }
+   ],
+   "contacted": false,
+   "note": ""
+  },
+  {
+   "cik": "0001790777",
+   "company_name": "Deepgram, Inc.",
+   "homepage_url": "https://deepgram.com",
+   "filing_date": "2026-12-01",
+   "amount_sold_usd": 19999991,
+   "state": "CA",
+   "description": "Deepgram sells voice AI model APIs \u2014 speech-to-text, text-to-speech (Flux TTS), and voice agent infrastructure \u2014 where the models are the core product.",
+   "related_persons": [
+    {
+     "name": "Scott Stephenson",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Adam Sypniewski",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Zach DeWitt",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Elizabeth de Saint-Aignan",
+     "relationships": [
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/1790777/000179077726000002/",
+   "accession_no": "0001790777-26-000002",
+   "first_seen": "2026-12-08",
+   "last_updated": "2026-12-08",
+   "review_reason": null,
+   "homepage_match": "strong",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.95,
+     "reason": "Builds and sells access to its own speech models (STT, TTS, voice agents); the model is the product. No disqualifiers present."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.95,
+     "reason": "The company's primary product\u2014voice AI APIs\u2014would not exist without machine learning. The homepage describes what the models do (STT, TTS, voice agents) and uses 'AI' as the lead noun. This matches the inclusion criteria and does not match any exclusion."
+    }
+   ],
+   "contacted": false,
+   "note": ""
+  },
+  {
+   "cik": "0002039044",
+   "company_name": "Pinpoint Analytics Inc.",
+   "homepage_url": "https://pinpointanalytics.ai",
+   "filing_date": "2026-12-01",
+   "amount_sold_usd": 1050000,
+   "state": "NJ",
+   "description": "AI-powered bid estimating and predictive pricing software for heavy civil construction contractors.",
+   "related_persons": [
+    {
+     "name": "James Carr",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Kip A. Frey",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Mark Zurada",
+     "relationships": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Austin Rabine",
+     "relationships": [
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2039044/000203904426000001/",
+   "accession_no": "0002039044-26-000001",
+   "first_seen": "2026-12-08",
+   "last_updated": "2026-12-08",
+   "review_reason": null,
+   "homepage_match": "strong",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.9,
+     "reason": "Core product is AI-driven bid prediction and an AI bidding assistant; model performs the core function, not a bolted-on feature."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.95,
+     "reason": "Homepage leads with 'AI Powered Bid Estimating Software' and explains what the model does (predictive pricing, bidding assistant), core function performed by AI."
+    }
+   ],
+   "contacted": false,
+   "note": ""
+  },
+  {
+   "cik": "0002116458",
+   "company_name": "Aevius Labs, Inc.",
+   "homepage_url": "https://aevius.ai",
+   "filing_date": "2026-12-01",
+   "amount_sold_usd": 19999996,
+   "state": "MA",
+   "description": "Patient intelligence platform using foundation models to understand health and disease across medical records and imaging.",
+   "related_persons": [
+    {
+     "name": "Rowland Pettit, MD, PhD, MBA",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Ming Yang Lu, PhD",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Dylan Morris",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Long Phi Le, MD, PhD",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Faisal Mahmood, PhD",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Kevin P. Davis",
+     "relationships": [
+      "Executive Officer"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2116458/000211645826000003/",
+   "accession_no": "0002116458-26-000003",
+   "first_seen": "2026-12-08",
+   "last_updated": "2026-12-08",
+   "review_reason": null,
+   "homepage_match": "strong",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.95,
+     "reason": "Foundation models are the core product: patient intelligence platform built on models learning health/disease from clinical data."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.95,
+     "reason": "Core product uses foundation models for patient intelligence; homepage describes model function."
+    }
+   ],
+   "contacted": false,
+   "note": ""
+  },
+  {
    "cik": "0002087718",
    "company_name": "Hardshell Inc",
    "homepage_url": "https://hardshell.ai",
@@ -1865,6 +2512,226 @@
  ],
  "review": [
   {
+   "cik": "0002015543",
+   "company_name": "Pi Health Inc.",
+   "homepage_url": "https://pihealth.ai",
+   "filing_date": "2026-12-07",
+   "amount_sold_usd": 17589593,
+   "state": "MA",
+   "description": "Pi Health's homepage describes the product as 'The AI-Native Operating System for Clinical Trials.' The core value proposition depends on the model: AI drafts study builds from protocols (CRFs, edit checks, visit schedules), performs document intelligence (classify, file, QC against TMF plans), continuous data-quality monitoring of every data point, EMR-to-EDC automation, source-grounded clinical-operations Q&A, and 'AI-native validation' with AI-drafted scripts and protocols. The platform is explicitly pitched as replacing the point-solution stack (CTMS, EDC, eTMF) with AI embedded in every workflow. This is not an AI feature bolted onto existing software \u2014 the model performs core jobs across the platform. No exclusion triggers: not a services firm (it is a software platform, though it also offers CRO services as a secondary offering), not biotech/drug discovery (it is a software tool for running trials, not discovering drugs), no crypto, no public sector/defense lead. Same company: the privacy policy names Pi Health Inc. at 55 Cambridge Parkway, Cambridge, MA, matching the Form D company name and Cambridge, MA location.",
+   "related_persons": [
+    {
+     "name": "Bobby Y Reddy",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Rohan Ganesh",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Marcello Damiani",
+     "relationships": [
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2015543/000110465926135049/",
+   "accession_no": "0001104659-26-135049",
+   "first_seen": "2026-12-08",
+   "last_updated": "2026-12-08",
+   "review_reason": "a model was under the confidence floor",
+   "homepage_match": "strong",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.9,
+     "reason": "The core product is an AI-native clinical trial platform where models perform core work: protocol-to-study-build generation, document intelligence, continuous data-quality monitoring, and EMR-to-EDC automation. The platform would not exist as described without machine learning."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.3,
+     "reason": "The company's primary product, FICS, is described as an 'AI-Native Operating System' where AI performs core clinical trial workflows. The homepage details specific AI capabilities (e.g., protocol-to-study build, intelligent edit checks) that are central to the product, not just features. This meets the rubric's inclusion criteria: the product's core function is performed by a model, and AI is the lead noun. The CRO services are secondary and do not disqualify the company. No exclusion criteria apply."
+    }
+   ]
+  },
+  {
+   "cik": "0002168476",
+   "company_name": "FASTLANE AI, LLC",
+   "homepage_url": "https://fastlane.ai",
+   "filing_date": "2026-12-04",
+   "amount_sold_usd": 1749998,
+   "state": "GA",
+   "description": "Fastlane AI is an AI-powered ad creative platform whose agent, Senna, learns a brand from a URL, analyzes competitor ads and reviews, generates dozens of ad concepts (videos, statics, AI creators), launches them across Meta/TikTok/Instagram, and iterates on results.",
+   "related_persons": [
+    {
+     "name": "Jonathan John",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Kyle Porter",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "James Conley",
+     "relationships": [
+      "Executive Officer"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2168476/000106299326006391/",
+   "accession_no": "0001062993-26-006391",
+   "first_seen": "2026-12-08",
+   "last_updated": "2026-12-08",
+   "review_reason": "a model was under the confidence floor",
+   "homepage_match": "strong",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.95,
+     "reason": "Fastlane AI's core product is an AI agent (Senna) that generates ad creative \u2014 the model performs the core work (scanning ads, researching competitors, generating videos/statics, launching campaigns). The homepage explains in detail what the AI does; the product would not exist without ML/LLMs. No exclusion criteria apply."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.1,
+     "reason": "The product's primary offering is AI-generated ad creative, and the homepage explicitly describes the model's role in learning, creating, and optimizing ads. This is not a bolted-on feature; the platform would not function without the AI agent. It is not a services firm, hardware, crypto, or public-sector focused. Therefore, it qualifies as an AI company under the rubric."
+    }
+   ]
+  },
+  {
+   "cik": "0002168575",
+   "company_name": "MemVerge, Inc.",
+   "homepage_url": "https://memverge.ai",
+   "filing_date": "2026-12-03",
+   "amount_sold_usd": 30499999,
+   "state": "CA",
+   "description": "MemVerge builds AI memory infrastructure: MemoryBox, a personal AI memory product, and MemMachine, an open-source memory layer that lets AI agents and applications learn, store, and recall user data and preferences across sessions.",
+   "related_persons": [
+    {
+     "name": "Chenggong Fan",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Jehoshua Bruck",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Bin Yue",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Weijie Yun",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Robin Ren",
+     "relationships": [
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2168575/000216857526000001/",
+   "accession_no": "0002168575-26-000001",
+   "first_seen": "2026-12-08",
+   "last_updated": "2026-12-08",
+   "review_reason": "a model was under the confidence floor",
+   "homepage_match": "strong",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.85,
+     "reason": "The homepage (memverge.ai, matching the Milpitas, CA address and CEO Charles/Chenggong Fan from the Form D) leads with AI products: MemoryBox, described as an AI tool organized around the user's persistent memory, and MemMachine, an open-source memory layer for AI agents that lets AI-powered applications learn, store, and recall data across sessions. These are AI infrastructure products whose core function is serving AI agents and models \u2014 the AI memory layer is the product, not a bolted-on feature. The legacy Memory Machine X for CXL product appears only in the nav, while the homepage's lead products are AI-native."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "no",
+     "confidence": 0.7,
+     "reason": "The case against holds because the product appears to be memory infrastructure with AI features, not a product whose core function is performed by a model. The include criteria are not clearly met, and the hardware association is a potential disqualifier."
+    }
+   ]
+  },
+  {
+   "cik": "0002167839",
+   "company_name": "EraDrive, Inc.",
+   "homepage_url": "https://eradrive.space",
+   "filing_date": "2026-12-02",
+   "amount_sold_usd": 19016302,
+   "state": "CA",
+   "description": "Spacecraft autonomy software and hardware for on-orbit rendezvous, swarming, and space traffic management.",
+   "related_persons": [
+    {
+     "name": "Simone D'Amico",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Sumant Sharma",
+     "relationships": [
+      "Executive Officer",
+      "Director",
+      "Promoter"
+     ]
+    },
+    {
+     "name": "Janelle Teng",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Justin Kruger",
+     "relationships": [
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2167839/000216783926000001/",
+   "accession_no": "0002167839-26-000001",
+   "first_seen": "2026-12-08",
+   "last_updated": "2026-12-08",
+   "review_reason": "a model was under the confidence floor",
+   "homepage_match": "strong",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.75,
+     "reason": "AI-native autonomy platform: deep learning perception, trajectory optimization, and model training (Era-Forge) perform the core product function, not a bolted-on feature."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.85,
+     "reason": "The case against relies on a broad interpretation of the robotics exclusion, but the evidence strongly supports inclusion. EraDrive's platform is AI-native, with deep learning perception and trajectory optimization as core functions. It builds and trains models (Era-Forge), sells products whose core function is performed by models (autonomous decision-making), and describes what the models do. The hardware is a delivery mechanism for the AI software, not the primary product. The robotics exclusion is likely intended for companies like Boston Dynamics, not for software-defined autonomy platforms. The defense focus is not the main emphasis of the homepage. Therefore, EraDrive meets the inclusion criteria and is not disqualified by exclusions."
+    }
+   ]
+  },
+  {
    "cik": "0001876674",
    "company_name": "RockED Co Inc.",
    "homepage_url": "https://rocked.us",
@@ -3413,5 +4280,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-01T02:02:02+00:00"
+ "updated_at": "2026-12-08T02:13:07+00:00"
 }

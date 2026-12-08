@@ -1,0 +1,70 @@
+{
+ "run_id": "2026-12-08",
+ "filings_pulled": 1279,
+ "parse_errors": 0,
+ "passed_filter": 91,
+ "filter_drops": {
+  "industry group": 1053,
+  "amount sold": 133,
+  "amendment": 2
+ },
+ "with_homepage": 66,
+ "final": {
+  "drop": 77,
+  "ship": 10,
+  "review": 4
+ },
+ "shipped": [
+  "Deepgram, Inc.",
+  "Pinpoint Analytics Inc.",
+  "Aevius Labs, Inc.",
+  "ROCKET DOCTOR AI INC.",
+  "Upstage AI, Inc.",
+  "Consio AI, Inc.",
+  "AiStrike, Inc.",
+  "RapidFire AI, Inc.",
+  "Superhuman Platform Inc.",
+  "SonarSource, Inc"
+ ],
+ "review": [
+  "EraDrive, Inc.",
+  "MemVerge, Inc.",
+  "FASTLANE AI, LLC",
+  "Pi Health Inc."
+ ],
+ "no_homepage_found": [
+  "Neucaff, Inc.",
+  "G2 REVERSE LOGISTICS INC.",
+  "O-ID, INC.",
+  "Batou XYZ Inc",
+  "Lossless Ltd Liability Co",
+  "AIQ Global, Inc.",
+  "Critical AI Research, Inc.",
+  "LCP Salt Lake City, LLC",
+  "Goals Finance Inc",
+  "Noetive AI Inc.",
+  "College Sports Company, Inc.",
+  "Open Technology Ventures Fund IV, L.P.",
+  "Collegiate Sports Connect, Inc.",
+  "Kihana, Inc.",
+  "RPC Sitcom Slate I Fund LLC",
+  "Keyz, LLC",
+  "All Power Labs, Inc.",
+  "Troubadour Golf & Field Club, LLC",
+  "HireTeamMate, Inc.",
+  "Cosmos Fund LLC",
+  "HG Industrial 2026, LLC",
+  "NanoClear Technologies, Inc.",
+  "Method Security, Inc.",
+  "Forecast II, a series of Wefunds LLC",
+  "Kivanti, Inc."
+ ],
+ "dashboard_changes": {
+  "companies added": 10,
+  "sent to review": 4
+ },
+ "tavily_searches": 124,
+ "tavily_cost_usd_if_paid": 0.992,
+ "model_cost_usd": 0.1124,
+ "runtime_minutes": 17.1
+}
