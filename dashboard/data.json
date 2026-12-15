@@ -1,6 +1,313 @@
 {
  "companies": [
   {
+   "cik": "0002057538",
+   "company_name": "Audivi AI Inc.",
+   "homepage_url": "https://audivi.ai",
+   "filing_date": "2026-12-14",
+   "amount_sold_usd": 2000000,
+   "state": "OH",
+   "description": "Audivi AI builds a fully automated drive-thru voice AI ordering system (Order AI) for quick service restaurants, with 98%+ order accuracy, multi-language support, and intelligent upselling.",
+   "related_persons": [
+    {
+     "name": "Seth Siegel",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Brandon Jansen",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Alan Boehme",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Meredith Fiertz",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Matthew Burr",
+     "relationships": [
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2057538/000205753826000004/",
+   "accession_no": "0002057538-26-000004",
+   "first_seen": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "review_reason": null,
+   "homepage_match": "strong",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.95,
+     "reason": "Audivi AI's core product, Order AI, is a voice AI agent that performs order-taking at drive-thrus with no human in the loop \u2014 the model is the product. The Form D company (Audivi AI Inc., Milford, OH) matches the website's headquarters (220 Mill Street, Milford, OH). No exclusions apply."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.95,
+     "reason": "Audivi AI\u2019s primary product, Order AI, is a voice ordering system whose core function\u2014order taking, multi-language conversation, and intelligent upselling\u2014is performed by a machine learning model. The company\u2019s homepage and press materials clearly describe it as an AI-driven product that would not exist without the underlying AI, and it does not fall into any excluded category."
+    }
+   ],
+   "contacted": false,
+   "note": ""
+  },
+  {
+   "cik": "0002168396",
+   "company_name": "Alita Technologies, Inc.",
+   "homepage_url": "https://alitahealth.ai",
+   "filing_date": "2026-12-14",
+   "amount_sold_usd": 2520619,
+   "state": "SC",
+   "description": "Alita is an AI front-desk agent for senior care that answers inquiries 24/7, qualifies and screens candidates, and self-schedules tours and interviews.",
+   "related_persons": [
+    {
+     "name": "Matthew Rosa",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Landon Feuerstein",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "A.J. Leone",
+     "relationships": [
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2168396/000216839626000001/",
+   "accession_no": "0002168396-26-000001",
+   "first_seen": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "review_reason": null,
+   "homepage_match": "weak",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.95,
+     "reason": "The Form D lists Matt Rosa as CEO of Alita Technologies; the snippet confirms Matt Rosa is Co-Founder & CEO of Alita, and the site (alitahealth.ai) describes Alita's product. The homepage describes an AI agent that answers inquiries, qualifies people, screens applicants, and schedules \u2014 the model performs the core job (an automated front desk/agent). This fits the 'named AI agents performing a core job' include criterion."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.9,
+     "reason": "Describes itself with 'AI' as lead noun and homepage describes what the AI agent does (answers, qualifies, schedules)."
+    }
+   ],
+   "contacted": false,
+   "note": ""
+  },
+  {
+   "cik": "0002166940",
+   "company_name": "Outmarket AI, Inc.",
+   "homepage_url": "https://outmarket.ai",
+   "filing_date": "2026-12-11",
+   "amount_sold_usd": 40714951,
+   "state": "CA",
+   "description": "AI company",
+   "related_persons": [
+    {
+     "name": "Vishal Harshvardhan Sankhla",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Anshu Narendra Jain",
+     "relationships": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Tony Pezzullo",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Jason Duboe",
+     "relationships": [
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2166940/000216694026000001/",
+   "accession_no": "0002166940-26-000001",
+   "first_seen": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "review_reason": null,
+   "homepage_match": "strong",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.95,
+     "reason": "Outmarket AI, Inc. matches outmarket.ai (Outmarket Inc., 'AI Operating System for Insurance'). The homepage leads with 'The AI Platform Built for Insurance' and describes core functions performed by AI \u2014 quote comparison, coverage gap analysis, proposal generation, policy checks, document analysis \u2014 which are model-performed document intelligence and generation tasks. The product's core value (saving 12\u201315 hours/week via automated document analysis and generation) would not exist without ML/LLMs. Not a services firm, not hardware, not crypto, not defense-focused."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.9,
+     "reason": "The company brands itself as an AI platform, and the homepage describes what the AI does (e.g., quote comparison, coverage gap analysis). This meets the inclusion criteria of describing itself with 'AI' as the lead noun and explaining what the model does. The core function of automating insurance workflows is performed by models, so the product would not exist without ML/LLMs. The exclusion for AI as a feature list item does not apply because AI is central to the product's identity."
+    }
+   ],
+   "contacted": false,
+   "note": ""
+  },
+  {
+   "cik": "0002150869",
+   "company_name": "Pansynapse Labs, Inc.",
+   "homepage_url": "https://pansynapse.com",
+   "filing_date": "2026-12-10",
+   "amount_sold_usd": 2450000,
+   "state": "MT",
+   "description": "AI company \u2014 sells CosmicMind, a memory/cognition layer for LLMs and AI agents, with detailed benchmarks on model performance.",
+   "related_persons": [
+    {
+     "name": "Boyd Bradshaw",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Pascal Simpkins",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Kyle Hendershot",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "David Ross",
+     "relationships": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Brendan Ozanne",
+     "relationships": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Edward Frank",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Steve Stupp",
+     "relationships": [
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2150869/000215086926000001/",
+   "accession_no": "0002150869-26-000001",
+   "first_seen": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "review_reason": null,
+   "homepage_match": "weak",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.95,
+     "reason": "PanSynapse Labs sells CosmicMind, a cognition/memory layer for AI models \u2014 model infrastructure whose core function is performed by/for ML models. The homepage explains in detail what the product does (token reduction, memory benchmarks, works with any model). This is AI infrastructure, not a feature bolted onto something else. No exclusions apply."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.9,
+     "reason": "Sells infrastructure (memory layer) for AI models; product would not exist without AI."
+    }
+   ],
+   "contacted": false,
+   "note": ""
+  },
+  {
+   "cik": "0002077128",
+   "company_name": "ShiftUp Inc.",
+   "homepage_url": "https://shiftupai.com",
+   "filing_date": "2026-12-08",
+   "amount_sold_usd": 3475000,
+   "state": "AZ",
+   "description": "ShiftUp sells agentic AI for sales pipeline generation: agents that scan an entire market, score accounts against a customer's ICP, and produce prioritized opportunities, account plans, stakeholder maps, and outreach strategies inside Salesforce.",
+   "related_persons": [
+    {
+     "name": "Nicholas B. Valla",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Ryan Adamson",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Ken Valla",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2077128/000207712826000005/",
+   "accession_no": "0002077128-26-000005",
+   "first_seen": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "review_reason": null,
+   "homepage_match": "strong",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.95,
+     "reason": "ShiftUp's homepage describes named AI agents that continuously evaluate every account in a market, surface opportunities, and generate account plans, strategies, and outreach \u2014 the agents perform the core job of the product. This satisfies the 'named AI agents performing a core job' and 'core function performed by a model' criteria. The Form D company name, location, and personnel (Nick Valla, Ryan Adamson, Ken Valla) match the website's team and Phoenix address."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.9,
+     "reason": "The homepage clearly describes named AI agents performing a core job (surfacing opportunities and providing strategies), which meets the include criteria. The product's core function is performed by these agents, and the homepage explains what they do. The exclusions do not apply, as it is not a services firm, hardware, crypto, or public-sector-focused. The case against is weak because the AI is central to the product's value proposition, not a mere feature."
+    }
+   ],
+   "contacted": false,
+   "note": ""
+  },
+  {
    "cik": "0002016049",
    "company_name": "RapidFire AI, Inc.",
    "homepage_url": "https://rapidfire.ai",
@@ -64,7 +371,7 @@
    "company_name": "Superhuman Platform Inc.",
    "homepage_url": "https://superhuman.com",
    "filing_date": "2026-12-07",
-   "amount_sold_usd": 19677836,
+   "amount_sold_usd": 20040087,
    "state": "CA",
    "description": "Superhuman is the email productivity app, now expanded into a platform (Mail, Docs, Calendar) whose core functions are performed by AI agents: the Go assistant that works across apps and tabs, Email Assistant that auto-drafts replies in your voice, Auto Labels and Auto Archive for inbox triage, custom agents for meeting prep and recaps, Humanizer and AI Detector for writing, and a library of 100+ agents. The homepage leads with the agents and explains in detail what each model-driven agent does.",
    "related_persons": [
@@ -106,10 +413,10 @@
      ]
     }
    ],
-   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2033975/000203397526000006/",
-   "accession_no": "0002033975-26-000006",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2033975/000203397526000007/",
+   "accession_no": "0002033975-26-000007",
    "first_seen": "2026-12-08",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-15",
    "review_reason": null,
    "homepage_match": "weak",
    "verdicts": [
@@ -1034,7 +1341,7 @@
    "company_name": "Litewave.AI, Inc",
    "homepage_url": "https://litewave.ai",
    "filing_date": "2026-11-09",
-   "amount_sold_usd": 1525000,
+   "amount_sold_usd": 1575000,
    "state": "CA",
    "description": "Litewave.AI sells an AI platform for quality and manufacturing compliance in regulated industries (pharma, food, cosmetics). Its core products \u2014 Litewave Digitize (domain-trained document AI that reads handwritten/scanned batch records) and Litewave Comply (AI agents acting as digital QA reviewers checking records against specs and regulations) \u2014 are model-performed functions. The homepage explains in detail what the models do: handwriting recognition, document intelligence, compliance checking, root-cause analysis. This is document intelligence and AI agents doing the core job, not AI bolted onto a workflow tool.",
    "related_persons": [
@@ -1045,10 +1352,10 @@
      ]
     }
    ],
-   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2060763/000206076326000006/",
-   "accession_no": "0002060763-26-000006",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2060763/000206076326000008/",
+   "accession_no": "0002060763-26-000008",
    "first_seen": "2026-11-16",
-   "last_updated": "2026-11-16",
+   "last_updated": "2026-12-15",
    "review_reason": null,
    "homepage_match": "strong",
    "verdicts": [
@@ -1619,7 +1926,7 @@
    "company_name": "CVAT.ai Corp",
    "homepage_url": "https://cvat.ai",
    "filing_date": "2026-10-28",
-   "amount_sold_usd": 2499998,
+   "amount_sold_usd": 3499998,
    "state": "DE",
    "description": "Data annotation platform (open-source, cloud, and enterprise) for building computer vision and audio AI training datasets, plus labeling services.",
    "related_persons": [
@@ -1643,10 +1950,10 @@
      ]
     }
    ],
-   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2157596/000215759626000001/",
-   "accession_no": "0002157596-26-000001",
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2157596/000215759626000002/",
+   "accession_no": "0002157596-26-000002",
    "first_seen": "2026-10-29",
-   "last_updated": "2026-10-29",
+   "last_updated": "2026-12-15",
    "review_reason": null,
    "homepage_match": "weak",
    "verdicts": [
@@ -2511,6 +2818,202 @@
   }
  ],
  "review": [
+  {
+   "cik": "0001628802",
+   "company_name": "Arena Analytics Inc.",
+   "homepage_url": "https://arena.io",
+   "filing_date": "2026-12-11",
+   "amount_sold_usd": 3950000,
+   "state": "MD",
+   "description": "Predictive workforce analytics using career-outcome data to match, reroute, and retain talent.",
+   "related_persons": [
+    {
+     "name": "Michael Rosenbaum",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Greg Heard",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Angela Jackson",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Charles A. Ledsinger, Jr.",
+     "relationships": [
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/1628802/000162880226000004/",
+   "accession_no": "0001628802-26-000004",
+   "first_seen": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "review_reason": "a model was under the confidence floor",
+   "homepage_match": "weak",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.9,
+     "reason": "Core product is predictive models: retention, flight-risk, and candidate-fit prediction; models perform the core function."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "no",
+     "confidence": 0.2,
+     "reason": "The case against is weak because the website clearly shows that the product's core function\u2014predicting retention, flight risk, and candidate success\u2014is performed by machine learning models. The company states it uses 'real career outcomes' to generate predictions, and the homepage describes what the model does. The product would not exist without these models, and the company is not a services firm or in an excluded vertical. Therefore, the evidence strongly supports that it is an AI company."
+    }
+   ]
+  },
+  {
+   "cik": "0001995178",
+   "company_name": "Opine Market, Inc.",
+   "homepage_url": "https://tryopine.com",
+   "filing_date": "2026-12-10",
+   "amount_sold_usd": 3000000,
+   "state": "NC",
+   "description": "Opine is an AI revenue intelligence and deal orchestration platform for technical sales, with AI agents that monitor deal risk, maintain CRM hygiene, and coordinate presales workflows.",
+   "related_persons": [
+    {
+     "name": "Akash Ganapathi",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Eric Engineer",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Austin Kelleher",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/1995178/000199517826000001/",
+   "accession_no": "0001995178-26-000001",
+   "first_seen": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "review_reason": "a model was under the confidence floor",
+   "homepage_match": "weak",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.9,
+     "reason": "Opine's homepage describes an AI project coordinator and named agents performing core jobs (deal risk monitoring, CRM hygiene, qualification, auto-building POV plans, generating stakeholder updates). The model is the core of the product, not a bolted-on feature. Founder Akash Ganapathi matches the Form D executive officer, and the site is built in North Carolina, matching the Durham, NC filing location."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.7,
+     "reason": "Named AI agents perform core deal orchestration and risk monitoring, as described on homepage."
+    }
+   ]
+  },
+  {
+   "cik": "0002168713",
+   "company_name": "Hedgerow AI, Inc.",
+   "homepage_url": "https://hedgerow-ai.com",
+   "filing_date": "2026-12-09",
+   "amount_sold_usd": 1687500,
+   "state": "MA",
+   "description": "AI for B Corps and purpose-led businesses. Use hosted Hedgerow or run models on your own on-premises server, connected to our gateway, with our help.",
+   "related_persons": [
+    {
+     "name": "Jami Friedman Leonelli",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Jeffery Ciesielski",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Andrew J. Meyer",
+     "relationships": [
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2168713/000216871326000001/",
+   "accession_no": "0002168713-26-000001",
+   "first_seen": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "review_reason": "a model was uncertain",
+   "homepage_match": "strong",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "uncertain",
+     "confidence": 0.6,
+     "reason": "The homepage mentions running models on-premises connected to their gateway, suggesting model infrastructure/hosting, which would qualify. But the text is too thin to confirm the model is the core product versus an AI feature for B Corps services."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.75,
+     "reason": "Sells model access/inference infrastructure; AI is lead noun."
+    }
+   ]
+  },
+  {
+   "cik": "0001973111",
+   "company_name": "Freckle.io, Inc.",
+   "homepage_url": "https://freckle.io",
+   "filing_date": "2026-12-08",
+   "amount_sold_usd": 2473400,
+   "state": "CA",
+   "description": "Freckle.io is a GTM workflow and data-enrichment platform built around a CLI for GTM engineers, with AI agents (Research Agent, ICP scoring) performing core workflow steps.",
+   "related_persons": [
+    {
+     "name": "Nathan Alex Merzvinskis",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/1973111/000197311126000004/",
+   "accession_no": "0001973111-26-000004",
+   "first_seen": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "review_reason": "a model was under the confidence floor",
+   "homepage_match": "weak",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.7,
+     "reason": "Freckle is a GTM workflow platform whose homepage shows named AI agents doing core jobs \u2014 a 'Research Agent' that enriches LinkedIn profiles and an agent that performs ICP scoring, embedded in workflows like 'Engagers to Qualified Leads.' The rubric explicitly includes tools where named AI agents perform a core job with the homepage explaining what work they do, even if the underlying tool (enrichment workflows) would function without them. It is not a services firm, hardware, crypto, or defense-focused, and the evidence (Form D company Freckle.io, Inc. matching the site's \u00a9 2026 Freckle.io Inc.) confirms the same company. Confidence is moderate rather than high because the product's spine is data enrichment orchestration, and the AI agents are workflow steps rather than the product itself \u2014 a reasonable classifier could see this as 'AI as a feature' on a Clay-style data tool."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "no",
+     "confidence": 0.8,
+     "reason": "Product would exist without ML/LLMs; AI is a feature, not the core."
+    }
+   ]
+  },
   {
    "cik": "0002015543",
    "company_name": "Pi Health Inc.",
@@ -4280,5 +4783,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-08T02:13:07+00:00"
+ "updated_at": "2026-12-15T10:16:44+00:00"
 }

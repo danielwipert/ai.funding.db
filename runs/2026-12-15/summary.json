@@ -1,0 +1,74 @@
+{
+ "run_id": "2026-12-15",
+ "filings_pulled": 1389,
+ "parse_errors": 0,
+ "passed_filter": 82,
+ "filter_drops": {
+  "industry group": 1178,
+  "amount sold": 125,
+  "amendment": 4
+ },
+ "with_homepage": 52,
+ "final": {
+  "drop": 70,
+  "review": 5,
+  "ship": 7
+ },
+ "shipped": [
+  "ShiftUp Inc.",
+  "CVAT.ai Corp",
+  "Pansynapse Labs, Inc.",
+  "Superhuman Platform Inc.",
+  "Outmarket AI, Inc.",
+  "Audivi AI Inc.",
+  "Alita Technologies, Inc."
+ ],
+ "review": [
+  "Freckle.io, Inc.",
+  "Litewave.AI, Inc",
+  "Hedgerow AI, Inc.",
+  "Opine Market, Inc.",
+  "Arena Analytics Inc."
+ ],
+ "no_homepage_found": [
+  "Firestorm Labs, Inc.",
+  "Stealth Critical Metals Inc",
+  "Assembly QP I, a series of Wefunds LLC",
+  "PCM GL Holdings, LP",
+  "Velatur Inc.",
+  "Wraggemamma, LLC",
+  "BAGH-B LLC",
+  "GIBO HOLDINGS Ltd  (GIBO, GIBOW)",
+  "GIBO HOLDINGS Ltd  (GIBO, GIBOW)",
+  "jermond davis life estate & trust",
+  "jermond davis life estate & trust",
+  "jermond davis life estate & trust",
+  "jermond davis life estate & trust",
+  "jermond davis life estate & trust",
+  "Dream Lab AI, Inc.",
+  "Project1303, Inc.",
+  "Jumeau Holdings, LLC",
+  "RCV Estate LLC",
+  "SOULIX",
+  "GSPC North Star SPV, LLC",
+  "Vasco HQ Inc.",
+  "BLV Fund 1 LLC",
+  "Two Lines Inc.",
+  "jermond davis life estate & trust",
+  "Bios US LP",
+  "Bios US LP",
+  "Bios US LP",
+  "ACTA Funds Master Series Resilience LLC",
+  "CCP Vancouver Oak Creek, LLC",
+  "Sportiv, Inc."
+ ],
+ "dashboard_changes": {
+  "sent to review": 4,
+  "amounts raised": 3,
+  "companies added": 5
+ },
+ "tavily_searches": 119,
+ "tavily_cost_usd_if_paid": 0.952,
+ "model_cost_usd": 0.0989,
+ "runtime_minutes": 15.3
+}
