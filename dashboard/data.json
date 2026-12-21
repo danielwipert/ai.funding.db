@@ -1,6 +1,339 @@
 {
  "companies": [
   {
+   "cik": "0002168337",
+   "company_name": "Hermes Vision, Inc.",
+   "homepage_url": "https://hermesvision.io",
+   "filing_date": "2026-12-18",
+   "amount_sold_usd": 1425000,
+   "state": "PA",
+   "description": "AI-powered precision agriculture: aerial imagery analysis for plant detection, counting, and targeted spray-route planning.",
+   "related_persons": [
+    {
+     "name": "Grant Matthew Wilkinson",
+     "relationships": [
+      "Executive Officer",
+      "Director",
+      "Promoter"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2168337/000216833726000001/",
+   "accession_no": "0002168337-26-000001",
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "review_reason": null,
+   "homepage_match": "strong",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.8,
+     "reason": "Hermes Vision's core product is AI-powered plant species detection from aerial imagery and automated spray-route generation \u2014 the model performs the core function (detect, count, decide what to treat). The company is explicitly hardware-agnostic ('Our intelligence runs on almost any imagery drone and spray rig you already own'), so this is not a robotics hardware play; it's a perception/decisioning software product that would not exist without ML. CEO background (AI strategy, AI vegetation management products) matches the Form D's Grant Wilkinson. No exclusion criteria apply."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.8,
+     "reason": "Core function is AI-powered detection and route generation from aerial imagery; product would not exist without ML."
+    }
+   ],
+   "contacted": false,
+   "note": ""
+  },
+  {
+   "cik": "0002075652",
+   "company_name": "Nowcasting.ai Inc.",
+   "homepage_url": "https://nowcasting.ai",
+   "filing_date": "2026-12-17",
+   "amount_sold_usd": 4500000,
+   "state": "CA",
+   "description": "",
+   "related_persons": [
+    {
+     "name": "Damian Ariel Scavo",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Maciej Grzegorz Donajski",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Matteo La Naia",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Neil Kapur",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Victor Orlovski",
+     "relationships": [
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2075652/000207565226000001/",
+   "accession_no": "0002075652-26-000001",
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "review_reason": null,
+   "homepage_match": "strong",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.95,
+     "reason": "The website confirms Streetbeat is a brand of Nowcasting.ai, Inc. The homepage leads with AI as the product: 'AI that grows revenue, not costs', an 'AI operating system', 'AI for banks and wealth firms', an 'AI analyst on call' for investing, and even discusses token cost per interaction. The core products are model-driven agents/intelligence, not AI bolted onto an existing product. No exclusion criteria apply (no crypto, no defense lead, not a consultancy). This is squarely an AI company."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.9,
+     "reason": "The homepage explicitly uses 'AI' as the lead noun for multiple products (e.g., 'AI operating system', 'AI for banks', 'AI investing') and describes what the AI does (grows revenue, provides financial intelligence, powers an AI analyst for investing). The mention of token costs and error rates confirms LLM usage. The Streetbeat App features a named AI agent ('AI analyst') performing a core job, which satisfies the include criteria. The company is a product builder, not a services firm, and no exclusion applies. The case against is weak and does not outweigh the clear evidence."
+    }
+   ],
+   "contacted": false,
+   "note": ""
+  },
+  {
+   "cik": "0002170244",
+   "company_name": "DealerCopilot.ai, Inc.",
+   "homepage_url": "https://dealercopilot.ai",
+   "filing_date": "2026-12-17",
+   "amount_sold_usd": 4999279,
+   "state": "SC",
+   "description": "DealerCopilot.ai sells role-based AI agents purpose-built for automotive dealership operations \u2014 service advisors, general managers, etc. \u2014 that autonomously execute best-practice workflows. The agents are the product: the homepage describes what they do (execute workflows, handle customer interactions, remove operational burden) rather than listing AI as a feature on a conventional dealership software tool. This satisfies the 'named AI agents performing a core job' include criterion. No exclusions apply: not a services firm, not hardware/robotics/biotech, no crypto, no public sector/defense focus.",
+   "related_persons": [
+    {
+     "name": "Evan Berney",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Todd Caputo",
+     "relationships": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Michael Bor",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "David Hudson",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Tony Rimas",
+     "relationships": [
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2170244/000217024426000001/",
+   "accession_no": "0002170244-26-000001",
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "review_reason": null,
+   "homepage_match": "strong",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.93,
+     "reason": "The homepage leads with AI agents as the product and explains what they do (autonomous execution of dealership workflows across roles), meeting the include criteria for an AI company."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.9,
+     "reason": "The homepage clearly sells a product whose core function is performed by AI agents\u2014named, role-specific agents that execute workflows autonomously. This meets the inclusion rubric (agents, lead noun 'AI agents', description of what the agents do). There is no evidence of exclusion categories (services, hardware, crypto, defense). The skeptical case is weak because the entire value proposition hinges on these agents, and the company describes itself with AI as the lead noun. The absence of explicit ML/LLM mention is not disqualifying given the rubric\u2019s broader inclusion criteria."
+    }
+   ],
+   "contacted": false,
+   "note": ""
+  },
+  {
+   "cik": "0002005540",
+   "company_name": "SynMax, Inc.",
+   "homepage_url": "https://synmax.com",
+   "filing_date": "2026-12-16",
+   "amount_sold_usd": 20225942,
+   "state": "TX",
+   "description": "Satellite-based maritime and energy intelligence: dark vessel detection, AIS spoofing detection, vessel attribution, and oil & gas production monitoring powered by AI and multi-source data fusion.",
+   "related_persons": [
+    {
+     "name": "William O. Perkins",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Eric Anderson",
+     "relationships": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Omar Haneef",
+     "relationships": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "David Brettell",
+     "relationships": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Dean Harkess",
+     "relationships": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "Saju Thomas",
+     "relationships": [
+      "Executive Officer"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2005540/000200554026000002/",
+   "accession_no": "0002005540-26-000002",
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "review_reason": null,
+   "homepage_match": "weak",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.8,
+     "reason": "SynMax's core products (Theia, Hyperion, Vulcan, Atlas) are intelligence products whose core function is performed by models: dark vessel detection, AIS spoofing detection, vessel attribution, and production forecasting from satellite imagery. The homepage describes what the analytics/AI actually does (detection, attribution, verification), and Atlas is described as an autonomous orchestrator running intelligence systems. This fits the 'detection/forecasting/document intelligence performed by a model' include criterion, not a mere AI feature bolted onto a non-AI product."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.8,
+     "reason": "The case against is weak because the Atlas product is explicitly an autonomous orchestrator, which is an AI agent that performs a core job (building and running intelligence systems). Additionally, products like Theia rely on AI for detection tasks that are central to their value proposition. The company states it combines 'AI' with other technologies, and the products would not function at scale without machine learning. Therefore, the inclusion criteria are likely met."
+    }
+   ],
+   "contacted": false,
+   "note": ""
+  },
+  {
+   "cik": "0002165334",
+   "company_name": "Tinfoil, Inc.",
+   "homepage_url": "https://tinfoil.sh",
+   "filing_date": "2026-12-16",
+   "amount_sold_usd": 12480000,
+   "state": "CA",
+   "description": "Tinfoil is a security research lab building privacy infrastructure for AI: it runs AI models inside secure hardware enclaves (confidential computing / TEEs) and sells private AI inference via an OpenAI-compatible API, plus a private Chat product, secure Containers for AI workloads, and 'Bunkers' for running agents privately. The core offering is model inference infrastructure \u2014 the model access and its privacy guarantees are the product. This squarely fits the 'sells model access or inference infrastructure' inclusion criterion. No exclusion criteria apply: no crypto/Web3, no defense/public-sector lead, not a services firm, and the AI is not a bolted-on feature.",
+   "related_persons": [
+    {
+     "name": "Tanya Verma",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Alexandre Servan-Schreiber",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Jules Guillaume Jacques B?nony Drean",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2165334/000216533426000001/",
+   "accession_no": "0002165334-26-000001",
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "review_reason": null,
+   "homepage_match": "weak",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.95,
+     "reason": "Primary product is private AI inference infrastructure and model access (encrypted enclave-based inference API, private chat with AI models, secure containers for AI workloads). The model is the core of the product, not a feature."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.9,
+     "reason": "Despite the case against, the website's tagline is 'Private AI', and the products (Chat, Inference, Bunkers for agents) are explicitly AI-focused. The customer stories are all AI-related. The inference API and chat provide model access, and the infrastructure is marketed specifically for AI workloads. The rubric includes selling model access or infrastructure, which Tinfoil does. Therefore, the case against does not hold, and Tinfoil qualifies as an AI company."
+    }
+   ],
+   "contacted": false,
+   "note": ""
+  },
+  {
+   "cik": "0002167472",
+   "company_name": "Arrive Accounting, Inc.",
+   "homepage_url": "https://arrive.accountants",
+   "filing_date": "2026-12-15",
+   "amount_sold_usd": 8779000,
+   "state": "FL",
+   "description": "AI operating system for accounting firms with autonomous agents for tax advisory, document extraction, and workflow automation, trained via RLHF.",
+   "related_persons": [
+    {
+     "name": "Steven Michael Gelley",
+     "relationships": [
+      "Executive Officer"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2167472/000216747226000002/",
+   "accession_no": "0002167472-26-000002",
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "review_reason": null,
+   "homepage_match": "weak",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.9,
+     "reason": "The website (arrive.accountants) is Arrive Accounting's homepage and describes an AI-native product: 'The AI Operating System for Accounting Firms,' with named AI agents (Ayyva, a tax-strategy advisory agent, a deep agent), model training via a Reinforcement Learning Center, document extraction accuracy metrics, and 100M+ AI tokens processed. The model is the core of the product, not a bolted-on feature. Note: the search snippet text appears to belong to a different company (Cajabra, a marketing agency for accountants), but the website text itself clearly matches Arrive Accounting, Inc."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.9,
+     "reason": "Homepage leads with 'AI Operating System' and describes models, RLHF, and named agents doing core work."
+    }
+   ],
+   "contacted": false,
+   "note": ""
+  },
+  {
    "cik": "0002057538",
    "company_name": "Audivi AI Inc.",
    "homepage_url": "https://audivi.ai",
@@ -2819,6 +3152,174 @@
  ],
  "review": [
   {
+   "cik": "0002165237",
+   "company_name": "Tractian Inc.",
+   "homepage_url": "https://tractian.com",
+   "filing_date": "2026-12-17",
+   "amount_sold_usd": 40000006,
+   "state": "GA",
+   "description": "Tractian is an industrial condition-monitoring and asset-management company that sells proprietary sensors (vibration, electrical) plus a software platform for predictive maintenance, downtime prevention, and reliability analytics, marketed as 'Physical AI' for asset-heavy industries.",
+   "related_persons": [
+    {
+     "name": "Igor Vinicius Alvarenga Marinelli",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Gabriel Lima Lameirinhas",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Daniel Heise",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Hans Robertson",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Lak Ananth",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Paul Kwan",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Anders Ranum",
+     "relationships": [
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2165237/000216523726000002/",
+   "accession_no": "0002165237-26-000002",
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "review_reason": "a model was uncertain",
+   "homepage_match": "strong",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "uncertain",
+     "confidence": 0.55,
+     "reason": "Tractian's homepage leads with 'Physical AI' and 'Multimodal Predictive Maintenance,' and describes AI-driven diagnostics, failure detection, and anomaly detection as core product functions. However, the product is a condition-monitoring and asset-management platform built around proprietary plug-and-play hardware (vibration sensors, electrical monitoring), which the exclusion rubric places in the hardware/robotics lane ('real AI, wrong lane'). The AI detection is central to the product's value proposition, but the hardware-first nature of the offering makes it ambiguous under the rubric's hardware exclusion. I cannot confidently classify this either way."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.85,
+     "reason": "Sells a product whose core function (predictive maintenance) is performed by AI models; homepage leads with 'Physical AI'."
+    }
+   ]
+  },
+  {
+   "cik": "0002127203",
+   "company_name": "RoleBotz, Inc.",
+   "homepage_url": "https://rolebotz.ai",
+   "filing_date": "2026-12-15",
+   "amount_sold_usd": 1350722,
+   "state": "DE",
+   "description": "RoleBotz sells an enterprise AI agent platform where named AI agents (\"RoleBots\") perform core professional work \u2014 estimating, variance analysis, claims checking, contract review \u2014 working from company files, applying profession-specific checks, and saving finished work products. The homepage explains in detail what the agents do (e.g., the Estimator RoleBot pricing a tank recoat and flagging unasked spec discrepancies). This squarely fits the rubric: named AI agents performing a core job, with the model as the product. No crypto, no services/consultancy model, no disqualifying defense focus (the GovCloud/GovBotz mention is a minor offering, not a lead).",
+   "related_persons": [
+    {
+     "name": "Nicholas Sabella",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2127203/000212720326000002/",
+   "accession_no": "0002127203-26-000002",
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "review_reason": "a model was uncertain",
+   "homepage_match": "strong",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "uncertain",
+     "confidence": 0.88,
+     "reason": "The homepage clearly describes AI agents doing core professional work (estimating, finance variance analysis, legal clause review), which satisfies the include criteria. However, the Form D only lists a Delaware shell address and one executive officer with no corroborating detail, so company identity confirmation rests on the matching domain (rolebotz.ai) and privacy contact email. The domain matches the company name exactly, so same-company risk is low."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.95,
+     "reason": "The homepage clearly describes a product whose core function is performed by AI models: named AI agents (e.g., Estimator, Finance, Legal) perform professional tasks such as variance analysis, change order review, and claims checking. The product would not exist without AI, as the agents are the central value proposition. The company is not a services firm, hardware, crypto, or primarily public sector; the government offering is one of many verticals. The inclusion criteria are met: the product sells agents/copilots, the homepage explains what the model does, and AI is the lead noun of the product. Therefore, RoleBotz is an AI company under the rubric."
+    }
+   ]
+  },
+  {
+   "cik": "0001760629",
+   "company_name": "Unite Genomics, Inc.",
+   "homepage_url": "https://unitegenomics.com",
+   "filing_date": "2026-12-14",
+   "amount_sold_usd": 4931445,
+   "state": "CA",
+   "description": "Unite Genomics is a health data platform focused on EHR integration, patient registries, clinical trial eligibility, and patient engagement for rare disease programs. The core product is data collection and workflow: patients import EHR data elements, the platform tracks patient journeys, verifies trial eligibility, and builds registries/dashboards. AI appears as feature items \u2014 'Gen AI-Based Engagement' (natural language querying of records) and 'Digest EHR Data' via NLP \u2014 on a platform whose primary functions (EHR retrieval, registries, journey tracking, eligibility screening) would work without them. No named AI agent performs a core job, and 'AI-Powered' is an adjective on a health insights platform rather than the product itself. The homepage does describe what the NLP/GenAI does, which makes this borderline, but the model is not the product.",
+   "related_persons": [
+    {
+     "name": "Taner Dagdelen",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Anthony Joseph",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Marc Morgenstern",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Jeremy Fiance",
+     "relationships": [
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/1760629/000176062926000003/",
+   "accession_no": "0001760629-26-000003",
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "review_reason": "a model was under the confidence floor",
+   "homepage_match": "strong",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "no",
+     "confidence": 0.6,
+     "reason": "Excluded under the rubric: AI appears as feature list items ('Gen AI-Based Engagement', NLP-based EHR digest) on a health data/EHR integration platform that would function without them, with no named AI agent doing a core job. The core product is EHR data collection, registries, and patient engagement, not a model."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.95,
+     "reason": "Lead product noun is 'AI-Powered'; core function uses Gen AI and NLP for health data insights."
+    }
+   ]
+  },
+  {
    "cik": "0001628802",
    "company_name": "Arena Analytics Inc.",
    "homepage_url": "https://arena.io",
@@ -4783,5 +5284,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-15T10:16:44+00:00"
+ "updated_at": "2026-12-21T21:17:11+00:00"
 }

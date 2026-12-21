@@ -1,0 +1,61 @@
+{
+ "run_id": "2026-12-21",
+ "filings_pulled": 1669,
+ "parse_errors": 0,
+ "passed_filter": 68,
+ "filter_drops": {
+  "industry group": 1468,
+  "amount sold": 130,
+  "amendment": 3
+ },
+ "with_homepage": 48,
+ "final": {
+  "drop": 58,
+  "review": 3,
+  "ship": 7
+ },
+ "shipped": [
+  "Audivi AI Inc.",
+  "Arrive Accounting, Inc.",
+  "SynMax, Inc.",
+  "Tinfoil, Inc.",
+  "Nowcasting.ai Inc.",
+  "DealerCopilot.ai, Inc.",
+  "Hermes Vision, Inc."
+ ],
+ "review": [
+  "Unite Genomics, Inc.",
+  "RoleBotz, Inc.",
+  "Tractian Inc."
+ ],
+ "no_homepage_found": [
+  "Salon DAO LLC",
+  "BLV Fund 1 LLC",
+  "jermond davis life estate & trust",
+  "Bios US LP",
+  "Bios US LP",
+  "Bios US LP",
+  "CCP Vancouver Oak Creek, LLC",
+  "Kittredge Investment Partners, LLC",
+  "Aseko, Inc.",
+  "Hockey Parent Holdings, L.P.",
+  "Vp plc",
+  "Harbor OpCo, Inc.",
+  "Petfive Brands Global Holding Inc.",
+  "Parcel Systems Inc.",
+  "Smart Detection Capital, LLC Series 1",
+  "Gleason Technology, Inc.",
+  "Virt Inc.",
+  "Electroflow Technologies, Inc.",
+  "Immortal Inc.",
+  "Dash 2 Dynamics, Inc."
+ ],
+ "dashboard_changes": {
+  "sent to review": 3,
+  "companies added": 6
+ },
+ "tavily_searches": 95,
+ "tavily_cost_usd_if_paid": 0.76,
+ "model_cost_usd": 0.0778,
+ "runtime_minutes": 15.8
+}
