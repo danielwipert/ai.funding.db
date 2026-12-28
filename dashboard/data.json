@@ -1,6 +1,232 @@
 {
  "companies": [
   {
+   "cik": "0001696371",
+   "company_name": "Lirio, Inc.",
+   "homepage_url": "https://lirio.com",
+   "filing_date": "2026-12-23",
+   "amount_sold_usd": 18878500,
+   "state": "TN",
+   "description": "Lirio is an AI company. Its product is a behavioral intelligence platform that uses agentic AI to generate deeply personalized, n-of-1 health outreach ('Precision Nudging') for health systems, payers, life sciences, and retail pharmacy \u2014 the model performs the core function of the product.",
+   "related_persons": [
+    {
+     "name": "Michael R West",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Marten den Haring",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Swati Reichmuth",
+     "relationships": [
+      "Executive Officer"
+     ]
+    },
+    {
+     "name": "William E. Mayer",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Kevin O'Brien",
+     "relationships": [
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/1696371/000169637126000005/",
+   "accession_no": "0001696371-26-000005",
+   "first_seen": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "review_reason": null,
+   "homepage_match": "strong",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.9,
+     "reason": "Lirio's core product is 'Precision Nudging,' a behavioral intelligence platform whose core function \u2014 selecting, personalizing, and optimizing individualized outreach \u2014 is performed by agentic AI combined with behavioral science. The homepage explicitly describes what the model does (n-of-1 personalization, learning from millions of interactions), and the company positions itself as 'healthcare's only behavioral science + agentic AI platform.' The Knoxville, TN location and CEO Marten den Haring match the Form D, confirming it's the same company."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.85,
+     "reason": "Homepage leads with agentic AI as core of Precision Nudging; named AI agent 'Nudgey' performs core job."
+    }
+   ],
+   "contacted": false,
+   "note": ""
+  },
+  {
+   "cik": "0002086972",
+   "company_name": "HyperSpectral Corp.",
+   "homepage_url": "https://hyperspectral.ai",
+   "filing_date": "2026-12-23",
+   "amount_sold_usd": 3152099,
+   "state": "VA",
+   "description": "AI company building spectral foundation models for real-time molecular identification and detection across diagnostics, food safety, biomanufacturing, and quality control.",
+   "related_persons": [
+    {
+     "name": "Lauren Stack",
+     "relationships": [
+      "Executive Officer",
+      "Director",
+      "Promoter"
+     ]
+    },
+    {
+     "name": "Matthew Theurer",
+     "relationships": [
+      "Executive Officer",
+      "Director",
+      "Promoter"
+     ]
+    },
+    {
+     "name": "Vincent Mattera, Jr.",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Juan Lopez",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "William Porteous",
+     "relationships": [
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2086972/000208697226000003/",
+   "accession_no": "0002086972-26-000003",
+   "first_seen": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "review_reason": null,
+   "homepage_match": "strong",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.95,
+     "reason": "HyperSpectral's core product is CortX, a Spectral Foundation Model trained on electromagnetic spectrum data \u2014 the model is the product, performing detection/identification of pathogens, contamination, and materials. The homepage explains in detail what the model does. Defense & security is one of five verticals, not a lead focus, so the defense exclusion doesn't apply."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.9,
+     "reason": "The homepage clearly describes a foundational AI model (CortX) that performs molecular identification from spectral data, making the model the core product. This meets the inclusion criteria: 'builds or trains models' and 'sells a product whose core function is performed by a model.' The company is not excluded as a services firm, hardware, biotech, or defense-focused (defense is one of several verticals). Thus, it is an AI company."
+    }
+   ],
+   "contacted": false,
+   "note": ""
+  },
+  {
+   "cik": "0002064003",
+   "company_name": "Vardera Labs Inc.",
+   "homepage_url": "https://varderalabs.com",
+   "filing_date": "2026-12-22",
+   "amount_sold_usd": 1265673,
+   "state": "MA",
+   "description": "Vardera Labs builds computer vision models that identify, grade, value, and authenticate collectibles (trading cards, coins, handbags, etc.) from photos, delivered via API to marketplaces, grading bodies, and live commerce platforms.",
+   "related_persons": [
+    {
+     "name": "Derek Bugley",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Benjamin Parfitt",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Michael Cox",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2064003/000206400326000002/",
+   "accession_no": "0002064003-26-000002",
+   "first_seen": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "review_reason": null,
+   "homepage_match": "strong",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.97,
+     "reason": "Vardera trains its own computer vision models to identify, grade, and value items from photos \u2014 the model is the product, sold via API. Clearly an AI company."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.95,
+     "reason": "The product's primary function is performed by ML models, and the homepage clearly describes what the model does, not just that it exists. No exclusion criteria apply."
+    }
+   ],
+   "contacted": false,
+   "note": ""
+  },
+  {
+   "cik": "0002170043",
+   "company_name": "Ability.AI Inc.",
+   "homepage_url": "https://ability.ai",
+   "filing_date": "2026-12-21",
+   "amount_sold_usd": 1057500,
+   "state": "DE",
+   "description": "Builds Trinity, an open-source AI operating system with departmental agents for professional services companies.",
+   "related_persons": [
+    {
+     "name": "IEVGEN VYBOROV",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2170043/000217004326000002/",
+   "accession_no": "0002170043-26-000002",
+   "first_seen": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "review_reason": null,
+   "homepage_match": "strong",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.95,
+     "reason": "Core product is an AI agent operating system (Trinity) with named agents doing core work; model is the product."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "yes",
+     "confidence": 0.8,
+     "reason": "Sells product with named AI agents performing core departmental jobs; homepage explains agent functions."
+    }
+   ],
+   "contacted": false,
+   "note": ""
+  },
+  {
    "cik": "0002168337",
    "company_name": "Hermes Vision, Inc.",
    "homepage_url": "https://hermesvision.io",
@@ -3152,6 +3378,204 @@
  ],
  "review": [
   {
+   "cik": "0002167799",
+   "company_name": "Regime Labs Inc.",
+   "homepage_url": "https://regime-lab.com",
+   "filing_date": "2026-12-23",
+   "amount_sold_usd": 3385000,
+   "state": "DE",
+   "description": "AI agent platform: agents built on a company's own knowledge, with named agents (Anvil, MarketDesk) and the open-source Agent OS runtime.",
+   "related_persons": [
+    {
+     "name": "Charles Edward Selkirk Roberts",
+     "relationships": [
+      "Executive Officer",
+      "Director",
+      "Promoter"
+     ]
+    },
+    {
+     "name": "Elise Margaret Alice Roberts",
+     "relationships": [
+      "Executive Officer",
+      "Promoter"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2167799/000091957426008592/",
+   "accession_no": "0000919574-26-008592",
+   "first_seen": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "review_reason": "a model was under the confidence floor",
+   "homepage_match": "weak",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.75,
+     "reason": "RegimeLab's homepage leads with an AI agent platform: named agents (Anvil, MarketDesk) and an open-source Agent OS harness perform core work \u2014 daily briefs, variance explanations, drafting replies with cited sources, research with backtesting. The model is the product, not a bolted-on feature. The 'how we work' snippet has a services flavor (they build and run agents for clients), which is the main caveat, but the homepage describes a platform with agents doing concrete jobs, so it clears the include bar."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "no",
+     "confidence": 0.8,
+     "reason": "strong_case_against"
+    }
+   ]
+  },
+  {
+   "cik": "0002167580",
+   "company_name": "BluePond Ai, Inc.",
+   "homepage_url": "https://bluepond.ai",
+   "filing_date": "2026-12-23",
+   "amount_sold_usd": 8150000,
+   "state": "NJ",
+   "description": "AI platform (SENSE) for commercial P&C insurance and reinsurance: underwriting, claims, document intelligence, and fraud detection.",
+   "related_persons": [
+    {
+     "name": "Tulika Rathi",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Disha Gabani",
+     "relationships": [
+      "Executive Officer"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2167580/000216758026000001/",
+   "accession_no": "0002167580-26-000001",
+   "first_seen": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "review_reason": "models disagree",
+   "homepage_match": "strong",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.9,
+     "reason": "BluePond.AI's core product is the SENSE platform, a GenAI-native platform performing document intelligence, underwriting automation, claims fraud detection, and submission triage \u2014 the model is the core of the product, not a bolted-on feature. The homepage describes what the AI does (e.g., '\u22646 hrs to intake, enrich and triage complex global facultative submissions', 'Broker CoPilot', 'GenAI-native architecture'). Location matches (New Jersey). Not a services firm despite transformation language \u2014 it sells a platform with named AI products."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "no",
+     "confidence": 0.9,
+     "reason": "Services firm/consultancy explicitly excluded under rubric."
+    }
+   ]
+  },
+  {
+   "cik": "0002171678",
+   "company_name": "Blobit, Inc.",
+   "homepage_url": "https://blobit.ai",
+   "filing_date": "2026-12-22",
+   "amount_sold_usd": 1500000,
+   "state": "CA",
+   "description": "Calibrated simulation twins that evaluate robot policies at scale and post-train them toward real-world reliability.",
+   "related_persons": [
+    {
+     "name": "Wali Ahmed",
+     "relationships": [
+      "Executive Officer",
+      "Director",
+      "Promoter"
+     ]
+    },
+    {
+     "name": "Sarim Sarfraz",
+     "relationships": [
+      "Executive Officer",
+      "Director",
+      "Promoter"
+     ]
+    },
+    {
+     "name": "Choudhry Abdullah",
+     "relationships": [
+      "Promoter"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2171678/000217167826000001/",
+   "accession_no": "0002171678-26-000001",
+   "first_seen": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "review_reason": "models disagree",
+   "homepage_match": "weak",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.82,
+     "reason": "Sells model evaluation and post-training infrastructure for robot policies (VLAs, diffusion, RL) \u2014 evals/infrastructure rule; not a robotics hardware maker."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "no",
+     "confidence": 0.8,
+     "reason": "Robotics is an excluded vertical; product is robot policy evaluation infrastructure."
+    }
+   ]
+  },
+  {
+   "cik": "0002171373",
+   "company_name": "Pathway RMS Holdings, LP",
+   "homepage_url": "https://pathwaylabs.com",
+   "filing_date": "2026-12-21",
+   "amount_sold_usd": 45000000,
+   "state": "NY",
+   "description": "AI biomarker (EchoNext) that detects previously undiagnosed heart disease from standard cardiac tests.",
+   "related_persons": [
+    {
+     "name": "Eric Kogan",
+     "relationships": [
+      "Executive Officer",
+      "Director"
+     ]
+    },
+    {
+     "name": "Ajit Bopalkar",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "Jonathan Haas",
+     "relationships": [
+      "Director"
+     ]
+    },
+    {
+     "name": "John Till",
+     "relationships": [
+      "Executive Officer"
+     ]
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/Archives/edgar/data/2171373/000217137326000001/",
+   "accession_no": "0002171373-26-000001",
+   "first_seen": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "review_reason": "a model was under the confidence floor",
+   "homepage_match": "weak",
+   "verdicts": [
+    {
+     "model": "z-ai/glm-5.3",
+     "label": "yes",
+     "confidence": 0.7,
+     "reason": "Core product is AI detection: model finds undiagnosed heart disease from cardiac tests; not mere AI feature, not drug discovery."
+    },
+    {
+     "model": "deepseek/deepseek-v4-flash",
+     "label": "no",
+     "confidence": 0.85,
+     "reason": "The company's product (EchoNext) uses AI for detection, which would normally qualify under 'detection' inclusion. However, the exclusion for biotech is triggered because the company is clearly a medical diagnostics firm (biomarker, clinical testing, hospital partnerships). The rubric intends to exclude such verticals even if they use AI. Therefore, it is not an AI company under this rubric."
+    }
+   ]
+  },
+  {
    "cik": "0002165237",
    "company_name": "Tractian Inc.",
    "homepage_url": "https://tractian.com",
@@ -5284,5 +5708,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-21T21:17:11+00:00"
+ "updated_at": "2026-12-28T22:30:27+00:00"
 }

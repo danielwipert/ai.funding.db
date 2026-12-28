@@ -1,0 +1,51 @@
+{
+ "run_id": "2026-12-28",
+ "filings_pulled": 927,
+ "parse_errors": 0,
+ "passed_filter": 46,
+ "filter_drops": {
+  "industry group": 781,
+  "amount sold": 98,
+  "amendment": 2
+ },
+ "with_homepage": 34,
+ "final": {
+  "drop": 38,
+  "ship": 4,
+  "review": 4
+ },
+ "shipped": [
+  "Ability.AI Inc.",
+  "Vardera Labs Inc.",
+  "Lirio, Inc.",
+  "HyperSpectral Corp."
+ ],
+ "review": [
+  "Pathway RMS Holdings, LP",
+  "Blobit, Inc.",
+  "Regime Labs Inc.",
+  "BluePond Ai, Inc."
+ ],
+ "no_homepage_found": [
+  "C2 Capital Group, Inc.",
+  "DroneBase, Inc.",
+  "ASPi Solutions, Inc.",
+  "Wealth Building Technologies, Inc.",
+  "MDF AP Holdings LLC",
+  "Umajin Inc.",
+  "S4 Sports & Entertainment, Inc.",
+  "Mindsmith Learning, Inc.",
+  "AlphaLitigation Inc.",
+  "Crosscut SPV Frontier LP - Series 3",
+  "Healthcare Automation Services Inc.",
+  "EVPWR Bplus LLC"
+ ],
+ "dashboard_changes": {
+  "companies added": 4,
+  "sent to review": 4
+ },
+ "tavily_searches": 58,
+ "tavily_cost_usd_if_paid": 0.464,
+ "model_cost_usd": 0.0501,
+ "runtime_minutes": 8.0
+}
